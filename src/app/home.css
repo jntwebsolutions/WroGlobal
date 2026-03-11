@@ -1,0 +1,637 @@
+#home {
+
+  /* BANNER */
+  #banner {
+    background-image: url(/assests/Background\ Image.webp);
+    padding-top: 300px;
+    padding-bottom: 100px;
+    margin-top: -200px;
+
+    h1 {
+      color: var(--white);
+      font-size: 45px;
+      font-weight: 600;
+      line-height: 63px;
+    }
+
+    .fun-fact-box {
+      color: var(--white);
+      padding-top: 25px;
+    }
+
+    .fun-fact-box h3 {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+      width: 100%;
+    }
+
+    .fun-fact-box h2 {
+      font-size: 25px;
+      font-weight: 500;
+    }
+
+    .fun-fact-box h2 sup {
+      margin-left: 10px;
+      color: var(--primary-color);
+      font-size: 23px;
+      top: 0;
+    }
+
+    .right {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding-left: 50px;
+    }
+
+    .right .textdesc {
+      color: var(--white);
+      font-weight: 300;
+    }
+
+    .right .double-btn {
+      display: flex;
+      gap: 20px;
+      padding-top: 40px;
+    }
+
+    .right .double-btn .get-a-quote {
+      background-color: var(--primary-color);
+    }
+
+    .right .double-btn .get-a-quote:hover {
+      background-color: var(--white);
+    }
+
+    .right .double-btn .explore-our-services {
+      border: 1px solid var(--white);
+      background-color: transparent;
+      color: var(--white);
+    }
+
+    .right .double-btn .explore-our-services:hover {
+      background-color: var(--white);
+      color: var(--black);
+    }
+  }
+
+  /* ADDRESS */
+  #address {
+    .right {
+      background-color: var(--black);
+    }
+
+    .right .box {
+      display: flex;
+      /* align-items: center; */
+      padding: 30px 30px 30px 50px;
+    }
+
+    .right .box .address-box {
+      /* padding: 30px; */
+    }
+
+    .right .box .address-box.left {
+      border-right: 1px solid rgba(255, 255, 255, 0.19);
+      width: 100%;
+    }
+
+    .right .box .address-box .address-icon {
+      color: #fff;
+      font-size: 22px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .right .box .address-box .address-icon svg {
+      color: var(--primary-color);
+    }
+
+    .right .box .address-box ul {
+      padding-top: 20px;
+    }
+
+    .right .box .address-box ul li {
+      color: var(--white);
+      font-size: 14px;
+      padding-bottom: 5px;
+    }
+
+    .right .box .address-box ul li a {
+      color: var(--white);
+    }
+
+    .right .box .address-box ul li span {
+      padding-right: 5px;
+      color: var(--primary-color);
+      font-size: 16px;
+    }
+  }
+
+  /* WHAT WE OFFER */
+  #what-we-offer,
+  #our-trade-areas {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    text-align: center;
+
+    .offer-box {
+      border: 1px solid rgba(0, 0, 0, 0.22);
+      border-radius: 10px;
+      padding: 50px 30px;
+      text-align: left;
+      height: 350px;
+      margin-bottom: 30px;
+    }
+
+    .offer-box .icon {
+      background-color: var(--primary-color);
+      padding: 10px;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .offer-box .icon svg {
+      font-size: 25px;
+      fill: var(--black);
+      color: var(--black);
+    }
+
+    .offer-box .button {
+      color: var(--black);
+    }
+
+    .last-box .offer-box {
+      background-image: url(/assests/Ready\ to\ Elevate\ Your\ Business.webp);
+      text-align: center;
+      border: none;
+    }
+
+    .last-box .offer-box h4 {
+      font-weight: 600;
+      line-height: 2.1rem;
+    }
+
+    .last-box .offer-box .textdesc {
+      color: var(--black);
+      padding-bottom: 15px;
+    }
+
+    .last-box .offer-box .common-btn {
+      background-color: var(--black);
+      color: var(--white);
+    }
+
+    .last-box .offer-box .common-btn:hover {
+      background-color: var(--primary-color);
+      color: var(--black);
+    }
+
+    .content {
+      padding-top: 20px;
+    }
+
+    .content h4 {
+      font-size: 20px;
+      font-weight: 600;
+      color: #000;
+    }
+
+    .content .textdesc {
+      font-size: 15px;
+      padding-top: 6px;
+      padding-bottom: 15px;
+    }
+
+    .content a {
+      color: var(--black);
+    }
+  }
+
+  /* OUR TRADE AREAS */
+  #our-trade-areas {
+    padding-top: 30px;
+
+    .offer-box {
+      padding: 0px;
+      height: auto;
+      height: 450px;
+      margin-bottom: 0;
+      position: relative;
+    }
+
+    .offer-box .image img {
+      border-radius: 10px 10px 0 0;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .offer-box .content {
+      padding: 25px 18px;
+      border-top: none;
+    }
+
+    .offer-box .content .textdesc {
+      padding-bottom: 0px;
+    }
+
+    .offer-box .content a {
+      position: absolute;
+      bottom: 25px;
+    }
+  }
+
+  /* INDUSTRIES WE SERVE */
+  #industries-we-serve {
+    background-color: var(--black);
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+    .top-head {
+      text-align: center;
+      color: var(--white);
+    }
+
+    .textdesc {
+      color: var(--white);
+    }
+
+    .industries-box {
+      padding-bottom: 40px;
+    }
+
+    .industries-box img {
+      border-radius: 5px;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .industries-box h3 {
+      color: var(--primary-color);
+      font-size: 18px;
+      font-weight: 400;
+      padding-top: 20px;
+      letter-spacing: 0.03rem;
+      margin-bottom: 5px;
+    }
+
+    .industries-box p {
+      color: var(--white);
+      font-weight: 300;
+      font-size: 15px;
+    }
+
+    .common-btn {
+      width: fit-content;
+      margin: 0 auto;
+    }
+  }
+
+  #home-project-together {
+    background-image: url(,./../assests/Project\ Together.webp);
+    padding-top: 50px;
+    padding-bottom: 60px;
+
+    .textdesc {
+      color: var(--white);
+    }
+
+    .right {
+      text-align: center;
+    }
+
+    .right .main-head {
+      color: var(--primary-color);
+    }
+
+    .right p {
+      color: var(--white);
+      margin-bottom: 30px;
+    }
+  }
+
+  /* WHY KICK START GLOBAL */
+  #kick-start-global {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    text-align: center;
+
+    .left {
+      padding-right: 30px;
+    }
+
+    .left img {
+      height: 550px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .left .client-satisfy {
+      background-color: var(--primary-color);
+      padding: 30px 20px 14px 20px;
+      width: 30%;
+      margin-left: 50px;
+      border-radius: 7px;
+      margin-top: -60px;
+      z-index: 9;
+      position: relative;
+    }
+
+    .left .client-satisfy h3 {
+      font-size: 30px;
+      font-weight: 600;
+    }
+
+    .left .client-satisfy p {
+      margin-top: -6px;
+      font-size: 16px;
+    }
+
+    .right {
+      padding-top: 40px;
+    }
+
+    .global-box {
+      display: flex;
+      gap: 20px;
+      padding-bottom: 12.4px;
+      padding-top: 12.4px;
+    }
+
+    .global-box .icon {
+      width: 12%;
+    }
+
+    .global-box .icon .icon-inner {
+      width: 50px;
+      height: 50px;
+      background-color: var(--primary-color);
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .global-box .icon .icon-inner svg {
+      font-size: 20px;
+    }
+
+    .global-box .content {
+      text-align: left;
+      width: 88%;
+    }
+
+    .global-box .content h3 {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .global-box .content p {
+      font-size: 15px;
+    }
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  #home {
+
+    /* BANNER */
+    #banner {
+      padding: 220px 15px 60px 15px;
+
+      h1 {
+        font-size: 35px;
+        line-height: 51px;
+        text-align: center;
+      }
+
+      .fun-fact-box {
+        text-align: center;
+      }
+
+      .fun-fact-box h3 {
+        width: 100%;
+        font-size: 16px;
+        line-height: 22px;
+      }
+
+      .fun-fact-box h2 {
+        font-size: 35px;
+      }
+
+      .right {
+        padding-left: 0px;
+        padding-top: 20px;
+      }
+
+      .right .textdesc {
+        text-align: center;
+      }
+
+      .right .double-btn {
+        display: block;
+        padding-top: 20px;
+      }
+
+      .double-btn .common-btn {
+        display: block;
+        margin: 0 auto;
+        margin-bottom: 20px;
+        text-align: center;
+        width: 300px;
+      }
+    }
+
+    /* ADDRESS */
+    #address {
+      .right {
+        padding-top: 30px;
+      }
+
+      .right .box {
+        padding: 20px 15px;
+      }
+
+      .right .box .address-box.left {
+        border-right: transparent;
+        width: 100%;
+      }
+
+      .right img {
+        margin-top: 25px;
+      }
+    }
+
+    /* WHAT WE OFFER */
+    #what-we-offer,
+    #our-trade-areas {
+      padding-left: 15px;
+      padding-right: 15px;
+      padding-bottom: 30px;
+
+      .offer-box {
+        height: auto;
+        margin-bottom: 30px;
+        padding: 50px 20px;
+      }
+
+      .offer-box .content a {
+        position: inherit;
+      }
+
+      .last-box .offer-box {
+        padding: 50px 10px;
+      }
+    }
+
+    #our-trade-areas {
+      .offer-box {
+        padding: 20px 20px;
+
+        .image img {
+          height: auto;
+        }
+
+        .content {
+          padding-left: 0 !important;
+          padding-right: 0 !important;
+        }
+      }
+    }
+
+    /* OUR TRADE AREAS */
+    #our-trade-areas {
+      padding-top: 0;
+
+      .offer-box .content {
+        padding: 25px 20px;
+      }
+    }
+
+    /* OUR TRADE AREAS */
+    #industries-we-serve {
+      padding: 60px 15px;
+
+      .industries-box h3 {
+        text-align: center;
+      }
+
+      .industries-box p {
+        text-align: center;
+        padding-top: 3px;
+      }
+    }
+
+    /* WHY KICK START GLOBAL */
+    #kick-start-global {
+      padding: 50px 15px 30px;
+
+      .left img {
+        height: auto;
+      }
+
+      .left .client-satisfy {
+        width: 60%;
+        margin-left: 30px;
+      }
+    }
+
+    #contact-form {
+      padding-bottom: 40px;
+    }
+  }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+  #home {
+    #banner {
+      padding-top: 250px;
+    }
+
+    #banner .right {
+      padding-left: 0px;
+      padding-top: 20px;
+    }
+
+    #what-we-offer {
+      padding-top: 50px;
+      padding-bottom: 50px;
+    }
+
+    #our-trade-areas {
+      padding-top: 0px;
+      padding-bottom: 50px;
+
+      .offer-box {
+        margin-bottom: 30px;
+      }
+    }
+
+    #industries-we-serve {
+      padding-top: 50px;
+      padding-bottom: 50px;
+    }
+
+    #global-equipment-solutions {
+      .column-reverse {
+        flex-direction: column-reverse;
+      }
+
+      .right {
+        padding-left: 10px;
+      }
+
+      .right img {
+        margin-bottom: 30px;
+      }
+    }
+
+    #kick-start-global {
+      .column-reverse {
+        display: flex;
+        flex-direction: column-reverse;
+      }
+
+      .column-reverse .right {
+        padding-top: 0px;
+      }
+
+      .left {
+        margin-top: 30px;
+      }
+    }
+
+    #trusted-partners-brands {
+      padding-bottom: 30px;
+
+      .left {
+        margin-bottom: 50px;
+      }
+    }
+  }
+
+  #footer {
+
+    .products,
+    .contact-us {
+      padding-left: 10px;
+      padding-top: 40px;
+    }
+
+    .top-border p {
+      text-align: center;
+    }
+
+    .top-border ul {
+      justify-content: space-between;
+      padding-top: 14px;
+    }
+  }
+
+}

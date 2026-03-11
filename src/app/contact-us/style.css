@@ -1,0 +1,171 @@
+body#contact-us-page {
+  #main-header .bottom-header .header-row .btns {
+    display: none;
+  }
+}
+
+#contact-us {
+  #common-banner {
+    background-image: url(/assests/contact-bg.webp);
+  }
+
+  #contact-details {
+    padding-top: 80px;
+
+    .box {
+      border: 1px solid rgba(0, 0, 0, .22);
+      border-radius: 10px;
+      padding: 25px;
+      height: 250px;
+    }
+
+    .box .icon {
+      background-color: var(--primary-color);
+      width: fit-content;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+    }
+
+    .box .icon svg {
+      font-size: 20px;
+    }
+
+    .box .main-head {
+      font-size: 22px;
+      padding-top: 10px;
+    }
+
+    .box .textdesc a {
+      color: #000;
+    }
+
+    .box .textdesc a:hover {
+      color: var(--primary-color);
+    }
+  }
+
+  #get-connected {
+    padding-top: 80px;
+    /* padding-bottom: 80px; */
+
+    .top-head {
+      text-align: center;
+    }
+
+    .box {
+      border: 1px solid var(--primary-color);
+      border-radius: 10px;
+      padding: 40px 20px;
+      text-align: center;
+      margin: 0 auto;
+      height: 250px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      transition: background 0.4s, transform 0.4s, color 0.4s;
+    }
+
+    .box:hover {
+      background-color: var(--primary-color);
+    }
+
+    .box.fax .icon svg {
+      font-size: 25px;
+    }
+
+    .box:hover .icon {
+      border: 1px solid var(--white);
+      background-color: var(--white);
+    }
+
+    .box .icon {
+      border: 1px solid var(--primary-color);
+      width: 55px;
+      height: 55px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50px;
+    }
+
+    .box .icon svg {
+      color: var(--primary-color);
+      font-size: 20px;
+    }
+
+    .box .content h3 {
+      font-size: 20px;
+      font-weight: 600;
+      padding-top: 20px;
+      padding-bottom: 6px;
+      text-transform: capitalize;
+    }
+
+    .box .content a {
+      display: block;
+      color: #000;
+      font-size: 16px;
+    }
+  }
+
+  /* MAP */
+
+  #map {
+    padding-bottom: 90px;
+
+    h3 {
+      font-size: 25px;
+      padding-bottom: 15px;
+      text-align: center;
+    }
+
+    iframe {
+      border-radius: 20px;
+      height: 400px;
+    }
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  #contact-us {
+    #get-connected {
+      padding: 50px 15px;
+    }
+
+    #contact-details {
+      padding-top: 50px;
+    }
+
+    #contact-details .box {
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    #get-connected .box {
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    #map {
+      padding-bottom: 30px;
+      padding-top: 30px;
+    }
+
+    #map iframe {
+      height: 300px;
+    }
+
+    #contact-form {
+      padding-bottom: 50px;
+    }
+
+    #contact-form .left .image-box {
+      padding-bottom: 10px;
+    }
+  }
+}

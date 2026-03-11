@@ -1,0 +1,103 @@
+#privacy-policy,
+#terms-of-service {
+
+    #common-banner {
+        background-image:
+            linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+            url(../assests/Privacy\ Policy-bg.webp);
+    }
+
+    .main-head {
+        padding-bottom: 6px;
+        font-size: 25px;
+    }
+
+    ul {
+        padding-left: 30px;
+        padding-bottom: 10px;
+    }
+
+    ul li {
+        font-weight: 300;
+        list-style: disc;
+        padding-bottom: 8px;
+        font-size: 16px;
+    }
+
+    ul li b {
+        font-weight: 600;
+    }
+
+    b {
+        font-weight: 600;
+    }
+
+    ol {
+        padding-left: 30px;
+        list-style-type: upper-alpha;
+
+        ul {
+            padding-top: 10px;
+        }
+
+        ul li {
+            font-weight: 300;
+        }
+    }
+
+    ol li {
+        font-weight: 600;
+    }
+
+    #scope-and-applicability,
+    #personal-data-we-collect,
+    #how-we-collect-data,
+    #cookies,
+    #third-party-services,
+    #international-data-transfers,
+    #data-retention,
+    #data-security,
+    #your-rights-choices,
+    #marketing-communications,
+    #children-and-minors,
+    #third-party-sites,
+    #changes-policy,
+    #complaints,
+    #miscellaneous,
+    #note {
+        padding-top: 30px;
+        padding-bottom: 40px;
+    }
+
+    /* PRIVACY POLICY INNER */
+    #privacy-policy-inner,
+    #terms-of-service-inner {
+        padding-bottom: 40px;
+        padding-top: 80px;
+
+        ul li {
+            font-size: 16px;
+            font-weight: 300;
+
+        }
+
+        ul li span {
+            font-weight: 500;
+        }
+
+        ul li a {
+            color: #353c40;
+        }
+    }
+
+    /* PURPOSES FOR PROCESSING & LEGAL BASIS */
+    #purposes-for-processing {
+        padding-top: 30px;
+        padding-bottom: 40px;
+
+        ul li b {
+            font-weight: 600;
+        }
+    }
+
+}

@@ -1,0 +1,496 @@
+.sourcing {
+  #common-banner {
+    background-image: url(/assests/sourcing-bg.webp);
+  }
+
+  #common-banner {
+    z-index: 0;
+    width: 100%;
+    height: 600px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .banner-img {
+    object-fit: cover;
+  }
+
+  .banner-overlay {
+    z-index: 1;
+    background: linear-gradient(rgba(0, 0, 0, .8), rgba(0, 0, 0, .8));
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+
+  .banner-content {
+    position: relative;
+    z-index: 3;
+  }
+
+  .breadcrumb {
+    display: flex;
+    gap: 6px;
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+  }
+
+  #boxes .box {
+    height: 250px !important;
+  }
+}
+
+.supply-chain-management {
+  #common-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+      url("/assests/Supply Chain Management.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    .banner-overlay {
+      background: none !important;
+    }
+  }
+
+  #boxes .box {
+    height: 250px !important;
+  }
+}
+
+.maintenance-and-upgrade {
+  #common-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+      url("/assests/Maintenance & Upgrade.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    .banner-overlay {
+      background: none !important;
+    }
+  }
+
+}
+
+.consulting-and-development {
+  #common-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+      url("/assests/Consulting & Development.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    .banner-overlay {
+      background: none !important;
+    }
+  }
+
+  #boxes .box {
+    height: 250px !important;
+  }
+}
+
+.product-development {
+  #common-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+      url("/assests/Product Development.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    .banner-overlay {
+      background: none !important;
+    }
+  }
+
+  #boxes .box {
+    height: 260px !important;
+  }
+}
+
+#services-inner {
+
+  /* SMART SOURCING, SUPERIOR RESULTS  */
+  #smart-sourcing {
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+    .top-head {
+      text-align: center;
+    }
+
+    .left img {
+      border-radius: 10px;
+      object-fit: cover;
+      height: 400px;
+    }
+
+    .right {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding-left: 20px;
+
+      .main-head {
+        font-size: 30px;
+        line-height: 2.5rem;
+      }
+
+      .textdesc {
+        text-align: justify;
+      }
+    }
+  }
+
+  /* BOXES */
+  #boxes {
+    .left {
+      padding-right: 30px;
+    }
+
+    .middle {
+      padding-left: 15px;
+      padding-right: 15px;
+    }
+
+    .right {
+      padding-left: 30px;
+    }
+
+    .box {
+      border: 1px solid #0000004d;
+      padding: 25px 20px 25px 25px;
+      height: 230px;
+      margin-bottom: 30px;
+      border-radius: 10px;
+    }
+
+    .box .icon {
+      width: 50px;
+      height: 50px;
+      background-color: var(--primary-color);
+      border-radius: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .box .icon svg {
+      font-size: 26px;
+    }
+
+    .box .content h3 {
+      font-size: 20px;
+      font-weight: 600;
+      padding-top: 12px;
+      padding-bottom: 1px;
+      line-height: 1.5em;
+    }
+  }
+
+  /* WHY CHOOSE WRO FOR SOURCING */
+  #why-choose {
+    background-color: var(--primary-color);
+    padding-top: 80px;
+    padding-bottom: 80px;
+    margin-top: 80px;
+
+    .top-head {
+      text-align: center;
+    }
+
+    .top-head .textdesc {
+      color: var(--black);
+    }
+
+    .box .content {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .box h4 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 4px;
+    }
+
+    .box h3 {
+      font-size: 18px;
+      font-weight: 600;
+      padding-top: 10px;
+      padding-bottom: 5px;
+    }
+
+    .box .textdesc {
+      font-size: 16px;
+      color: var(--black);
+      font-weight: 400;
+      text-align: justify;
+      padding-top: 10px;
+    }
+
+    .left {
+      padding-right: 40px;
+    }
+
+    .middle {
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    .right {
+      padding-left: 40px;
+    }
+  }
+
+  /* WHY SOURCING MATTERS */
+  #why-sourcing-matters {
+    padding-top: 90px;
+    padding-bottom: 80px;
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .prograss-bar-inner {
+      padding-bottom: 20px;
+    }
+
+    .prograss-bar-inner .top h3,
+    .prograss-bar-inner .top h4 {
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .progress-bar {
+      background-color: var(--black);
+    }
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding-right: 30px;
+
+      .textdesc {
+        text-align: justify;
+      }
+    }
+
+    img {
+      border-radius: 10px;
+      height: 500px;
+      object-fit: cover;
+    }
+  }
+
+  /* OUR COMMITMENT TO YOU */
+  #our-sourcing-process {
+    text-align: center;
+
+    .commitment-box.yellow {
+      background-color: var(--primary-color);
+    }
+
+    .commitment-box {
+      padding: 40px;
+      text-align: left;
+      margin-bottom: 28px;
+      height: 280px;
+      border-radius: 10px;
+    }
+
+    .commitment-box h4 {
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    .commitment-box .textdesc {
+      margin-bottom: 0;
+      padding-top: 10px;
+    }
+
+    .commitment-box.black {
+      background-color: var(--black);
+      color: var(--white);
+    }
+
+    .commitment-box.black h4 {
+      color: var(--primary-color);
+    }
+
+    .commitment-box.black .textdesc {
+      color: var(--white);
+      font-weight: 300;
+    }
+  }
+
+  /* FAQ */
+  #faq {
+    padding-bottom: 80px;
+  }
+
+  #cta {
+    margin-top: 60px;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  #services-inner {
+    #smart-sourcing {
+      padding: 50px 15px;
+      padding-bottom: 30px;
+
+      .left img {
+        height: auto;
+      }
+
+      .right {
+        padding-left: 10px;
+        text-align: center;
+        padding-top: 30px;
+      }
+
+      .right .textdesc {
+        text-align: center;
+      }
+    }
+
+    #boxes {
+      padding-left: 15px;
+      padding-right: 15px;
+    }
+
+    #boxes .box {
+      text-align: center;
+      height: auto;
+    }
+
+    #boxes .box .icon {
+      margin: 0 auto;
+    }
+
+    #boxes .left {
+      padding-right: 10px;
+    }
+
+    #boxes .right {
+      padding-left: 10px;
+    }
+
+    #why-choose {
+      padding: 50px 15px;
+      margin-top: 40px;
+
+      .left {
+        padding-right: 15px;
+      }
+
+      .right {
+        padding-left: 15px;
+      }
+
+      .middle {
+        padding: 20px 15px;
+      }
+
+      .box {
+        text-align: center;
+      }
+
+      .box .content {
+        justify-content: center;
+      }
+
+      .left .textdesc,
+      .middle .textdesc,
+      .right .textdesc {
+        text-align: center;
+      }
+    }
+
+    #why-sourcing-matters {
+      padding: 50px 15px 10px 15px;
+      text-align: center;
+
+      .left {
+        padding-right: 15px;
+      }
+
+      .left .textdesc {
+        text-align: center;
+        padding-bottom: 10px;
+      }
+
+      img {
+        margin-top: 20px;
+        height: auto;
+      }
+    }
+
+    #our-sourcing-process {
+      padding: 30px 15px;
+
+      .commitment-box {
+        height: auto;
+        padding: 40px 30px;
+        text-align: center;
+      }
+    }
+
+    #faq {
+      padding-top: 0 !important;
+      padding-bottom: 40px;
+    }
+
+    #cta {
+      margin-top: 0px;
+    }
+  }
+
+  .supply-chain-management #boxes .box,
+  .consulting-and-development #boxes .box,
+  .product-development #boxes .box {
+    height: auto !important;
+  }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+  .supply-chain-management #boxes .box {
+    height: 320px !important;
+  }
+
+  .maintenance-and-upgrade #boxes .box {
+    height: 320px !important;
+  }
+
+  .consulting-and-development #boxes .box {
+    height: 350px !important;
+  }
+
+  .product-development #boxes .box {
+    height: 340px !important;
+  }
+
+  #services-inner #boxes {
+    .left {
+      padding-right: 20px;
+    }
+
+    .middle {
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+
+    .right {
+      padding-left: 20px
+    }
+  }
+}

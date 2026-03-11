@@ -1,0 +1,337 @@
+#trade-area {
+ 
+
+  /* WHERE INNOVATION MEETS EXPERTISE IN TRADE SERVICES  */
+  #innovation-meets-expertise {
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+    .left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      .main-head {
+        padding-bottom: 10px;
+      }
+
+      .all-funfacts {
+        padding-top: 30px;
+      }
+
+      .funfact {
+        text-align: center;
+        padding: 0;
+      }
+
+      .funfact h3 {
+        font-weight: 600;
+        font-size: 30px;
+      }
+
+      .funfact h3 span {
+        color: var(--primary-color);
+      }
+
+      .funfact p {
+        font-weight: 500;
+        font-size: 15px;
+        margin-bottom: 0;
+      }
+    }
+
+    .right {
+      padding-left: 40px;
+
+      img {
+        border-radius: 10px;
+      }
+    }
+  }
+
+  /* TRADE SOLUTIONS ACROSS INDUSTRIES */
+  #trade-solutions {
+    text-align: center;
+
+    img {
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .right {
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding-left: 25px;
+
+      h4 {
+        font-size: 20px;
+        font-weight: 600;
+      }
+
+      ul {
+        padding-top: 8px;
+        margin-bottom: 20px;
+      }
+
+      ul li {
+        font-size: 16px;
+        font-weight: 500;
+        padding-bottom: 5px;
+      }
+
+      ul li span {
+        padding-right: 10px;
+      }
+
+      ul li span svg {
+        color: var(--primary-color);
+        font-size: 21px;
+      }
+
+      .common-btn {
+        background-color: var(--primary-color);
+        width: fit-content;
+      }
+
+      .common-btn:hover {
+        background-color: var(--black);
+        color: var(--white);
+      }
+    }
+
+    .electronics-and-automation,
+    .industrial-systems {
+      padding-bottom: 100px;
+    }
+  }
+
+  /* NEXT PROJECT TOGETHER */
+  #next-project-together {
+    background-image: url(../assests//let’s\ power\ your\ next\ project\ together.webp);
+    padding-top: 90px;
+    padding-bottom: 90px;
+    color: var(--white);
+
+    .top-head {
+      text-align: center;
+      width: 70%;
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 0;
+    }
+
+    .top-head .main-head {
+      color: var(--primary-color);
+    }
+
+    .top-head p {
+      width: 70%;
+      margin: 0 auto;
+      color: var(--white);
+    }
+
+    .common-btn {
+      width: fit-content;
+      margin: 0 auto;
+      margin-top: 20px;
+      padding: 13px 40px;
+    }
+  }
+
+  /* WHY WRO GLOBAL */
+  #why-wro-global {
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+    img {
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .top-head {
+      text-align: center;
+      padding-bottom: 20px;
+    }
+
+    .icon-box {
+      display: flex;
+      gap: 20px;
+      padding-top: 10px;
+      padding-bottom: 10px;
+    }
+
+    .icon-box .icon .icon-inner {
+      background-color: var(--primary-color);
+      width: 50px;
+      height: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50px;
+    }
+
+    .icon-box .icon .icon-inner svg {
+      font-size: 20px;
+    }
+
+    .icon-box .content h4 {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .icon-box .content .textdesc {
+      font-weight: 400;
+    }
+
+    .client-satisfaction {
+      background-color: var(--primary-color);
+      padding: 18px 12px;
+      border-radius: 6px;
+      width: fit-content;
+      text-align: center;
+      margin-top: -40px;
+      z-index: 9;
+      position: relative;
+      margin-left: 50px;
+
+      p,
+      h2 {
+        margin-bottom: 0;
+      }
+
+      h2 {
+        font-size: 30px;
+        font-weight: 600;
+      }
+
+      p {
+        font-size: 15px;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  /* NEXT PROJECT TOGETHER */
+
+  #trade-area {
+    #next-project-together {
+      padding: 60px 15px;
+
+      .right {
+        padding: 0;
+      }
+    }
+
+    #innovation-meets-expertise {
+      padding-top: 60px;
+      padding-bottom: 60px;
+      padding-left: 15px;
+      padding-right: 15px;
+      text-align: center;
+
+      .right {
+        padding-left: 10px;
+      }
+
+      .left .all-funfacts {
+        padding-top: 20px;
+        padding-bottom: 30px;
+      }
+    }
+
+    #trade-solutions {
+      padding-left: 15px;
+      padding-right: 15px;
+
+      .industrial-systems {
+        flex-direction: column-reverse;
+        padding-bottom: 20px;
+        padding-top: 30px;
+      }
+
+      .industrial-systems img {
+        margin-top: 30px;
+        margin-bottom: 30px;
+      }
+
+      .industrial-systems-and-solutions img {
+        margin-top: 0px;
+      }
+
+      .industrial-systems-and-solutions {
+        flex-direction: row;
+      }
+
+      .top-head {
+        padding-bottom: 0;
+      }
+
+      .right {
+        padding-left: 10px;
+        padding-top: 30px;
+        text-align: center;
+      }
+
+      .right .common-btn {
+        margin: 0 auto;
+      }
+
+      .electronics-and-automation {
+        padding-bottom: 30px;
+      }
+
+      .electronics-and-automation img {
+        margin-top: 40px;
+      }
+
+      /* .industrial-systems .row
+      {
+        flex-direction: column-reverse;
+      } */
+    }
+
+    #next-project-together .top-head {
+      width: 100%;
+    }
+
+    #next-project-together .top-head p {
+      width: 100%;
+    }
+
+    #why-wro-global {
+      padding: 60px 15px 0 15px;
+
+      .client-satisfaction {
+        margin-top: -120px;
+        margin-left: 20px;
+      }
+
+      .right {
+        margin-top: 30px;
+      }
+    }
+
+  }
+}
+
+@media only screen and (min-width: 600px) and (max-width:992px) {
+  #trade-area {
+    #innovation-meets-expertise {
+      padding-top: 50px;
+      padding-bottom: 50px;
+
+      .right {
+        padding-left: 10px;
+        margin-top: 30px;
+      }
+
+      .right img {
+        width: 80%;
+      }
+    }
+  }
+}

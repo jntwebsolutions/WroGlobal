@@ -1,0 +1,349 @@
+#services {
+
+  /* EXPERT SOLUTIONS */
+  #expert-solutions {
+    padding-top: 80px;
+
+    .left {
+      img {
+        border-radius: 10px;
+        width: 95%;
+      }
+    }
+
+    .right {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      .main-head {
+        padding-bottom: 6px;
+      }
+    }
+  }
+
+  /* DRIVING GROWTH THROUGH QUALITY SERVICES */
+  #driving-growth {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    text-align: center;
+
+    .left {
+      padding-right: 20px;
+    }
+
+    .right {
+      padding-left: 20px;
+    }
+
+    .offer-box {
+      border: 1px solid rgba(0, 0, 0, 0.22);
+      border-radius: 10px;
+      padding: 30px 30px;
+      text-align: left;
+      margin-bottom: 30px;
+      height: 390px;
+
+      .icon-box {
+        display: flex;
+        gap: 10px;
+      }
+
+      .icon-box-icon {
+        width: 15%;
+      }
+
+      .icon-box-content {
+        width: 85%;
+        display: flex;
+        align-items: center;
+
+        h4 {
+          font-size: 20px;
+          font-weight: 600;
+          margin-bottom: 0;
+        }
+
+        .textdesc {
+          padding-top: 6px;
+          font-size: 15px;
+        }
+      }
+    }
+
+    .offer-box .icon {
+      background-color: var(--primary-color);
+      padding: 10px;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .offer-box .icon svg {
+      font-size: 25px;
+    }
+
+    .last-box .offer-box {
+      background-image: url(/assests/Ready\ to\ Elevate\ Your\ Business.webp);
+      text-align: center;
+      border: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding-left: 80px;
+      padding-right: 80px;
+    }
+
+    .last-box .offer-box h4 {
+      font-weight: 600;
+      line-height: 2.1rem;
+    }
+
+    .last-box .offer-box .textdesc {
+      color: var(--black);
+      margin-bottom: 0;
+      padding-bottom: 0;
+      padding-top: 4px;
+      line-height: 1.6rem;
+    }
+
+    .last-box .offer-box .common-btn {
+      background-color: var(--black);
+      color: var(--white);
+    }
+
+    .last-box .offer-box .common-btn:hover {
+      background-color: var(--white);
+      color: var(--black);
+    }
+
+    .content {
+      padding-top: 20px;
+    }
+
+
+
+    .content .textdesc {
+      font-size: 15px;
+      padding-top: 6px;
+    }
+
+    .content ul {
+      padding-left: 20px;
+      margin-bottom: 40px;
+    }
+
+    .content ul li {
+      list-style: disc;
+      font-weight: 500;
+      margin-bottom: 5px;
+    }
+
+    .content ul li::marker {
+      color: var(--primary-color);
+    }
+
+    .content a {
+      color: var(--black);
+    }
+
+    .content .common-btn {
+      background-color: var(--primary-color);
+    }
+
+    .content .common-btn:hover {
+      background-color: var(--black);
+      color: var(--white);
+    }
+  }
+
+  /* DELIVERING VALUE, STEP BY STEP */
+  #step-by-step {
+    text-align: center;
+    padding-bottom: 80px;
+
+    .left {
+      img {
+        border-radius: 10px;
+      }
+    }
+
+    .right {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      .icon-box {
+        display: flex;
+        padding-bottom: 12px;
+        padding-top: 12px;
+      }
+
+      .icon-box .content {
+        text-align: left;
+      }
+
+      .icon-box .icon {
+        width: 15%;
+      }
+
+      .icon-box .icon .icon-inner {
+        background-color: var(--primary-color);
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 26px;
+      }
+
+      .icon-box .icon .icon-inner svg {
+        color: var(--black);
+      }
+
+      .icon-box .content {
+        width: 85%;
+      }
+
+      .icon-box .content h3 {
+        color: var(--black);
+        font-size: 20px;
+        font-weight: 600;
+      }
+
+      .icon-box .content p {
+        color: var(--desc);
+        margin-bottom: 0;
+        padding-bottom: 0;
+        font-size: 16px;
+      }
+    }
+  }
+
+  /* INDUSTRIES WE SERVE */
+  #industries-we-serve {
+    background-color: var(--black);
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+    .top-head {
+      text-align: center;
+      color: var(--white);
+    }
+
+    .textdesc {
+      color: var(--white);
+    }
+
+    .industries-box {
+      padding-bottom: 40px;
+    }
+
+    .industries-box img {
+      border-radius: 5px;
+    }
+
+    .industries-box h3 {
+      color: var(--primary-color);
+      font-size: 18px;
+      font-weight: 400;
+      padding-top: 20px;
+      letter-spacing: 0.03rem;
+      margin-bottom: 5px;
+    }
+
+    .industries-box p {
+      color: var(--white);
+      font-weight: 300;
+      font-size: 15px;
+    }
+
+    .common-btn {
+      width: fit-content;
+      margin: 0 auto;
+    }
+  }
+
+  /* TRUSTED PARTNERS & BRANDS */
+  #trusted-partners-brands {
+    padding-bottom: 80px;
+    padding-top: 90px;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  #services {
+    #expert-solutions {
+      padding-top: 50px;
+      padding-left: 15px;
+      padding-right: 15px;
+      text-align: center;
+
+      .row {
+        flex-direction: column-reverse;
+      }
+
+      .left img {
+        width: 100%;
+        margin-top: 20px;
+      }
+
+      .roe {
+        flex-direction: column-reverse;
+      }
+    }
+
+    #driving-growth {
+      padding: 50px 15px 30px 15px;
+
+      .left {
+        padding-right: 10px;
+      }
+
+      .right {
+        padding-left: 10px;
+      }
+
+      .offer-box {
+        height: auto;
+        padding: 30px 20px;
+      }
+
+      .last-box .offer-box {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+    }
+
+    #step-by-step {
+      padding-left: 15px;
+      padding-right: 15px;
+      padding-bottom: 50px;
+
+      .right {
+        margin-top: 20px;
+      }
+
+      .right .icon-box {
+        gap: 15px;
+      }
+    }
+
+    #industries-we-serve {
+      padding: 50px 15px;
+
+      .industries-box {
+        text-align: center;
+        padding-bottom: 20px;
+      }
+    }
+
+    #trusted-partners-brands {
+      padding: 50px 15px;
+    }
+  }
+}
